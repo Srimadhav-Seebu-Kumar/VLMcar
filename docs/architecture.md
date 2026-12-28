@@ -1,7 +1,9 @@
 # Architecture
 
+> Source design, not verified physical autonomy. The intended use is hardware-free or supervised hobby RC-car research only; see the [evidence register](evidence-and-status.md). Existing controls are not safety certification.
+
 ## Scope
-This monorepo contains a full offline control stack for a zero-shot RC car project:
+This monorepo contains a offline research stack for a zero-shot RC car project:
 - ESP32-CAM firmware captures frames and executes short motion pulses.
 - Local FastAPI backend performs validation, policy, and safety gating.
 - Local Ollama model provides vision-language decisions.

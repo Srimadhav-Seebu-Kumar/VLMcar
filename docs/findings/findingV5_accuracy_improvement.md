@@ -1,7 +1,9 @@
 # Finding V5: Accuracy Improvement Research -- 20% to 90%+ Target
 
+> **Evidence note (2026-12-28 documentation review):** this is a historical experiment report. The recorded benchmark did not meet its 90%+ target; one model was not evaluated because its download failed. Projections and recommendations in this report are not achieved results, operational instructions, or physical safety evidence. See [evidence and implementation status](../evidence-and-status.md) for the canonical current interpretation.
+
 **Date:** 2026-03-22
-**Status:** COMPLETE — all models benchmarked, findings documented
+**Status:** historical comparative findings documented; one candidate unavailable, target not achieved
 **Goal:** Improve navigation accuracy from 20% (llava 7B) to 90%+ on 10 synthetic scenarios
 
 ---
