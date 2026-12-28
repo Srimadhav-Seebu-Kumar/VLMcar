@@ -1,5 +1,7 @@
 # Testing Strategy
 
+> Historical developer workflows and test design. The current workflow is a CI placeholder, and passing tests are not revalidated in this documentation review. Keep evaluation isolated and hardware-free; the steps below do not establish permission or safety for physical autonomy. See [evidence and implementation status](evidence-and-status.md).
+
 ## Test layers
 - Unit tests: schemas, parsers, policy, utility functions.
 - Integration tests: API routes with TestClient and storage.
